@@ -196,3 +196,90 @@ html {
     text-wrap: balance;
   }
 }
+
+/* Page transitions */
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.5s ease-out;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Enhanced button styling */
+/* .text-primary-600:hover {
+  background-color: #0284c7;
+  padding: 2px 4px;
+  border-radius: 4px;
+} */
+
+/* Enhanced card styling */
+.shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Smooth page transitions */
+.page-enter-active {
+  transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Fade in animation for project detail */
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Content styling */
+.prose h3 {
+  @apply text-xl font-semibold text-gray-900 mb-3 mt-6;
+}
+
+.prose p {
+  @apply text-gray-600 mb-4 leading-relaxed;
+}
+
+.prose ul {
+  @apply list-disc list-inside text-gray-600 mb-4;
+}
+
+.prose h3:first-of-type {
+  @apply mt-0;
+}

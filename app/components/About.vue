@@ -21,8 +21,8 @@ const { isVisible, elementRef } = useScrollAnimation()
               I bring ideas to life through clean code and creative solutions.
             </p>
           </div>
-          <div class="bg-gradient-to-br from-primary-100 to-blue-200 rounded-2xl h-80 flex items-center justify-center">
-            <p class="text-gray-500">Your Photo Here</p>
+          <div class="bg-gradient-to-br from-primary-100 to-blue-200 rounded-2xl h-80 flex items-center justify-center overflow-hidden">
+            <img src="/images/my-profile.png" alt="Profile" class="w-full h-full object-cover cursor-move draggable">
           </div>
         </div>
       </div>

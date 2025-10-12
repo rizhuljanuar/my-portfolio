@@ -20,7 +20,7 @@ const scrollToSection = (id: string) => {
     <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
       <div class="container mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-16">
-          <a href="#" class="text-xl font-bold text-primary-600">My Portfolio</a>
+          <NuxtLink to="/" class="text-xl font-bold text-primary-600">My Portfolio</NuxtLink>
 
           <!-- Desktop Menu -->
           <div class="hidden md:flex space-x-8">
@@ -36,7 +36,7 @@ const scrollToSection = (id: string) => {
             <button @click="scrollToSection('skills')" class="text-gray-700 hover:text-primary-600 transition-colors">
               Skills
             </button>
-            <button @click="scrollToSection('contact')" class="text-gray-700 hover:text-primary-600 transition-colors">
+            <button  class="text-gray-700 hover:text-primary-600 transition-colors">
               Contact
             </button>
           </div>

@@ -1,5 +1,24 @@
 <script setup lang="ts">
-const { isVisible, elementRef } = useScrollAnimation()
+const { isVisible, elementRef } = useScrollAnimation();
+
+const isMenuOpen = ref(false);
+
+const scrollToSection = (id: string) => {
+  const element = document.getElementById(id)
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth' })
+    isMenuOpen.value = false
+  }
+}
+
+const downloadCV = () => {
+  const link = document.createElement('a')
+  link.href = '/CV - Rizhul Januar Ramadhan.pdf'
+  link.download = 'CV - Rizhul Januar Ramadhan.pdf'
+  document.body.appendChild(link)
+  link.click()
+  document.body.removeChild(link)
+}
 </script>
 
 <template>
@@ -20,10 +39,10 @@ const { isVisible, elementRef } = useScrollAnimation()
           Full Stack Developer & Creative Problem Solver
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <UiButton variant="primary" size="lg" @click="() => {}">
-            View My Work
+          <UiButton variant="primary" size="lg" @click="downloadCV">
+            Download CV
           </UiButton>
-          <UiButton variant="secondary" size="lg" @click="() => {}">
+          <UiButton  variant="secondary" size="lg" @click="scrollToSection('contact')">
             Contact Me
           </UiButton>
         </div>
